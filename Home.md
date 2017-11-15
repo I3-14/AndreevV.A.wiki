@@ -13,3 +13,5 @@
 * [HTML-файл часов](https://github.com/I3-14/AndreevV.A/blob/master/index.html)
 * [CSS-файл](https://github.com/I3-14/AndreevV.A/blob/master/style.css)
 * [JS-файл](https://github.com/I3-14/AndreevV.A/blob/master/clockscript.js)
+
+![часы](http://d.zaix.ru/4XoD.png)
