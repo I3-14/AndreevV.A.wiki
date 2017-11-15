@@ -10,6 +10,6 @@
 Типовой задачей каждого студента является разработка собственного одностраничного приложения (SPA, single page application), в качестве примера были созданы аналоговые часы:
 > [Пример часов](https://www.w3schools.com/graphics/canvas_clock_start.asp)
 
-* [HTML-код часов](https://github.com/I3-14/AndreevV.A/blob/master/index.html)
+* [HTML-файл часов](https://github.com/I3-14/AndreevV.A/blob/master/index.html)
 * [CSS-файл](https://github.com/I3-14/AndreevV.A/blob/master/style.css)
 * [JS-файл](https://github.com/I3-14/AndreevV.A/blob/master/clockscript.js)
